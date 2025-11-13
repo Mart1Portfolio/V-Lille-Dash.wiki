@@ -6,6 +6,6 @@ Ce projet utilise les données ouvertes (Open Data) fournies par la MEL pour aff
 
 ## Navigation
 
-* [Installation et Lancement](#1‐-installation)
-* [Fonctionnalités](#2‐-Fonctionnalites)
-* [Architecture et sources des données](#3‐-Archi‐et‐Donnees)
+* [Installation et Lancement](1‐-installation)
+* [Fonctionnalités](2‐-Fonctionnalites)
+* [Architecture et sources des données](3‐-Archi‐et‐Donnees)
